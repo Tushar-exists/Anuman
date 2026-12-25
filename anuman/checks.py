@@ -4,12 +4,12 @@ from datetime import date
 
 import pandas as pd
 
-from .features import target_times
+from .clock import deadline, target_times
 from .store import Feeds
 
 RANGES = {
-    ("demand", "demand"): (8_000, 65_000),  # MW
-    ("operator", "operator"): (8_000, 65_000),
+    ("demand", "demand"): (5_000, 65_000),  # MW
+    ("operator", "operator"): (5_000, 65_000),
     ("weather", "temperature"): (-25, 42),  # °C
     ("weather", "wind"): (0, 160),  # km/h
     ("weather", "sunshine"): (0, 1_100),  # W/m²
@@ -37,7 +37,7 @@ def check(feeds: Feeds, today: date) -> list[str]:
     if published < len(needed):
         warnings.append(f"operator: {published} of {len(needed)} half hours published")
 
-    now = pd.Timestamp(today, tz="UTC") + pd.Timedelta(hours=8)
+    now = deadline(today)
     latest = feeds["demand"]["demand"].dropna().index.max()
     if now - latest > pd.Timedelta(hours=24):
         problems.append(f"demand: the last reading is from {latest:%d %B %H:%M}")

@@ -1,4 +1,4 @@
-"""Turns the feeds into model inputs, using only what was known at 09:00 UTC on the day of issue."""
+"""Turns the feeds into model inputs, using only what was known at 09:00 on the day of issue."""
 
 from datetime import date
 
@@ -6,11 +6,9 @@ import holidays
 import numpy as np
 import pandas as pd
 
+from .clock import LOCAL, deadline, target_times
 from .store import Feeds
 
-LOCAL = "Europe/London"
-ISSUE_HOUR = 9
-KNOWN_UNTIL = pd.Timedelta(hours=8)  # readings take up to an hour to appear
 FEATURES = [
     "half_hour",
     "weekday",
@@ -28,12 +26,6 @@ FEATURES = [
     "wind",
     "sunshine",
 ]
-
-
-def target_times(issued: date) -> pd.DatetimeIndex:
-    """The 48 half hours the operator also forecasts: from 05:00 tomorrow."""
-    start = pd.Timestamp(issued, tz="UTC") + pd.Timedelta(days=1, hours=5)
-    return pd.date_range(start, periods=48, freq="30min")
 
 
 def build(feeds: Feeds, issued: list[date]) -> pd.DataFrame:
@@ -86,7 +78,7 @@ def _recent_change(demand: pd.Series, issued: list[date]) -> dict[date, float]:
     """How the last full day compares with the same day a week before."""
     changes = {}
     for day in issued:
-        end = pd.Timestamp(day, tz="UTC") + KNOWN_UNTIL
+        end = deadline(day)
         last = demand[end - pd.Timedelta(hours=23, minutes=30) : end].mean()
         week = pd.Timedelta(days=7)
         changes[day] = (

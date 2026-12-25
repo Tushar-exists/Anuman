@@ -25,6 +25,7 @@ def test_the_first_run_trains_promotes_and_forecasts(first_day):
     assert len(state["forecast"]["points"]) == 48
     scores = state["backtest"]["scores"]
     assert scores["own"]["mae"] < scores["last-week"]["mae"]
+    assert 70 < scores["with-operator"]["coverage"] < 90
     assert (root / "registry/v1/middle.txt").exists()
     json.dumps(state, allow_nan=False)
 

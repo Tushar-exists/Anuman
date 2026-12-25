@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 
 from anuman import store
-from anuman.features import target_times
+from anuman.clock import deadline, target_times
 
 TODAY = date(2026, 6, 15)
 
@@ -13,7 +13,7 @@ TODAY = date(2026, 6, 15)
 def make_feeds(today: date = TODAY, first: str = "2025-01-01") -> dict[str, pd.DataFrame]:
     """An invented grid: daily and weekly patterns, heating demand, noise, and a decent operator."""
     random = np.random.default_rng(3)
-    now = pd.Timestamp(today, tz="UTC") + pd.Timedelta(hours=8)
+    now = deadline(today)
     times = pd.date_range(
         pd.Timestamp(first, tz="UTC"), now + pd.Timedelta(days=3), freq="30min", name="time"
     )

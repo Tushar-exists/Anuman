@@ -3,7 +3,8 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
-from anuman.features import FEATURES, KNOWN_UNTIL, build, target_times
+from anuman.clock import deadline, target_times
+from anuman.features import FEATURES, build
 
 from .conftest import TODAY
 
@@ -11,14 +12,14 @@ from .conftest import TODAY
 def test_a_forecast_covers_the_same_half_hours_as_the_operators():
     times = target_times(date(2026, 12, 24))
     assert (len(times), str(times[0])) == (48, "2026-12-25 05:00:00+00:00")
+    assert str(target_times(date(2026, 7, 1))[0]) == "2026-07-02 04:00:00+00:00"
 
 
 def test_nothing_after_the_deadline_can_reach_a_feature(feeds):
     """Change every reading taken after the deadline. The features must stay the same."""
     issued = date(2026, 3, 10)
-    deadline = pd.Timestamp(issued, tz="UTC") + KNOWN_UNTIL
     tampered = {name: feed.copy() for name, feed in feeds.items()}
-    tampered["demand"].loc[tampered["demand"].index > deadline, "demand"] = 1.0
+    tampered["demand"].loc[tampered["demand"].index > deadline(issued), "demand"] = 1.0
     before, after = build(feeds, [issued]), build(tampered, [issued])
     pd.testing.assert_frame_equal(before[FEATURES], after[FEATURES])
     assert not before["demand"].equals(after["demand"])

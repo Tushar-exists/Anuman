@@ -28,8 +28,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: data
-          key: feeds-${{ github.run_id }}
-          restore-keys: feeds-
+          key: national-${{ github.run_id }}
+          restore-keys: national-
       - run: pip install -e .
       - run: python -m anuman daily
       - name: Commit the forecast before the day it describes

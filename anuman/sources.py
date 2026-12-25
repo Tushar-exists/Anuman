@@ -7,6 +7,8 @@ from datetime import date, timedelta
 import httpx
 import pandas as pd
 
+from .clock import london
+
 ELEXON = "https://data.elexon.co.uk/bmrs/api/v1"
 WEATHER = "https://previous-runs-api.open-meteo.com/v1/forecast"
 # Large cities stand in for where people live. The weights are populations in millions.
@@ -51,7 +53,11 @@ def _parallel(calls: list[tuple[str, dict]], workers: int = 6) -> list:
 
 
 def demand(start: date, end: date) -> pd.DataFrame:
-    """Measured transmission system demand in MW."""
+    """Measured national demand in MW.
+
+    Not transmission system demand: that adds exports and pumped storage, which the operator's
+    forecast leaves out. Comparing the two makes the operator look 2,000 MW worse than it is.
+    """
     calls = []
     while start <= end:
         last = min(end, start + timedelta(days=6))
@@ -59,27 +65,28 @@ def demand(start: date, end: date) -> pd.DataFrame:
         calls.append((f"{ELEXON}/demand/outturn", dates))
         start = last + timedelta(days=1)
     rows = [row for reply in _parallel(calls) for row in reply["data"]]
-    return _table(rows, "initialTransmissionSystemDemandOutturn", "demand")
+    return _table(rows, "initialDemandOutturn", "demand")
 
 
 def operator(start: date, end: date) -> pd.DataFrame:
-    """The grid operator's own forecast, as it stood at 09:00 UTC on each day.
+    """The grid operator's own forecast, as it stood at 09:00 in London on each day.
 
     Each one covers the 48 half hours from 05:00 the next morning.
     """
     days = pd.date_range(start, end)
+    nine = [london(day.date(), 9) for day in days]
     calls = [
         (
             f"{ELEXON}/forecast/demand/day-ahead/history",
-            {"publishTime": f"{day:%Y-%m-%d}T09:00Z", "format": "json"},
+            {"publishTime": f"{time:%Y-%m-%dT%H:%MZ}", "format": "json"},
         )
-        for day in days
+        for time in nine
     ]
     tables = []
     for day, reply in zip(days, _parallel(calls), strict=True):
         rows = [row for row in reply["data"] if row["boundary"] == "N"]
         if rows:
-            table = _table(rows, "transmissionSystemDemand", "operator")
+            table = _table(rows, "nationalDemand", "operator")
             tables.append(table.assign(issued=day.date()))
     return pd.concat(tables) if tables else pd.DataFrame(columns=["operator", "issued"])
 

@@ -7,8 +7,9 @@ from pathlib import Path
 import pandas as pd
 
 from . import checks, monitor
+from .clock import target_times
 from .evaluate import backtest, difference, errors, summary
-from .features import build, target_times
+from .features import build
 from .model import Model
 from .registry import Registry
 from .store import FIRST_DAY, Feeds, Store
