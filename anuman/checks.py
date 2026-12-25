@@ -9,15 +9,34 @@ from .store import Feeds
 
 RANGES = {
     ("demand", "demand"): (5_000, 65_000),  # MW
-    ("operator", "operator"): (5_000, 65_000),
     ("weather", "temperature"): (-25, 42),  # °C
     ("weather", "wind"): (0, 160),  # km/h
     ("weather", "sunshine"): (0, 1_100),  # W/m²
 }
 
 
+OPERATOR = (5_000, 65_000)
+
+
 class BadData(Exception):
     pass
+
+
+def clean(feeds: Feeds) -> tuple[Feeds, list[str]]:
+    """Blank out impossible operator values. We can forecast without them, so they aren't fatal."""
+    operator = feeds["operator"].copy()
+    bad = operator["operator"].notna() & ~operator["operator"].between(*OPERATOR)
+    recent = operator[bad].iloc[-48:]
+    recent = recent[recent.index > operator.index.max() - pd.Timedelta(days=14)]
+    operator.loc[bad, "operator"] = float("nan")
+    warnings = []
+    if len(recent):
+        worst = recent["operator"].iloc[-1]
+        warnings.append(
+            f"operator: ignored {len(recent)} impossible values, such as {worst:,.0f} MW "
+            f"for {recent.index[-1]:%d %b %H:%M}"
+        )
+    return {**feeds, "operator": operator}, warnings
 
 
 def check(feeds: Feeds, today: date) -> list[str]:

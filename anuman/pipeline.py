@@ -31,8 +31,8 @@ class Pipeline:
         self.backtest_file = root / "registry" / "backtest.json"
 
     def daily(self) -> dict:
-        feeds = self.store.update(self.today)
-        warnings = checks.check(feeds, self.today)
+        feeds, warnings = checks.clean(self.store.update(self.today))
+        warnings += checks.check(feeds, self.today)
         rows = self.rows(feeds)
         live = self.judge(feeds)
         shift = monitor.inputs(rows)

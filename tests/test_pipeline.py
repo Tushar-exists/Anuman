@@ -72,6 +72,15 @@ def test_a_silent_operator_gives_a_warning_not_a_gap(first_day, monkeypatch):
     assert all(p["forecast"] and p["operator"] is None for p in state["forecast"]["points"])
 
 
+def test_an_impossible_operator_value_is_ignored_with_a_warning(feeds):
+    broken = {name: feed.copy() for name, feed in feeds.items()}
+    broken["operator"].iloc[-1, 0] = 0.0
+    cleaned, warnings = checks.clean(broken)
+    assert cleaned["operator"]["operator"].isna().sum() == 1
+    assert "impossible" in warnings[0]
+    assert checks.clean(feeds)[1] == []
+
+
 def test_impossible_readings_stop_the_forecast(feeds):
     broken = {name: feed.copy() for name, feed in feeds.items()}
     broken["demand"].iloc[-1] = 900_000
