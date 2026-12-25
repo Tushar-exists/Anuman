@@ -1,0 +1,1268 @@
+{
+ "chosen": "with-operator",
+ "scores": {
+  "own": {
+   "days": 175,
+   "mae": 1039.3,
+   "mape": 4.3,
+   "coverage": 82.2
+  },
+  "with-operator": {
+   "days": 175,
+   "mae": 705.9,
+   "mape": 2.92,
+   "coverage": 82.9
+  },
+  "operator": {
+   "days": 175,
+   "mae": 739.9,
+   "mape": 3.08
+  },
+  "last-week": {
+   "days": 175,
+   "mae": 1923.5,
+   "mape": 7.7
+  }
+ },
+ "against_operator": {
+  "own": {
+   "days": 175,
+   "mw": 300.3,
+   "low": 206.4,
+   "high": 398.1
+  },
+  "with-operator": {
+   "days": 175,
+   "mw": -34.1,
+   "low": -54.5,
+   "high": -1.7
+  }
+ },
+ "daily": [
+  {
+   "day": "2026-06-27",
+   "own": 1307.3,
+   "with-operator": 1075.3,
+   "operator": 1306.3,
+   "last-week": 1817.5
+  },
+  {
+   "day": "2026-06-28",
+   "own": 873.6,
+   "with-operator": 538.3,
+   "operator": 806.5,
+   "last-week": 1287.2
+  },
+  {
+   "day": "2026-06-29",
+   "own": 924.8,
+   "with-operator": 625.4,
+   "operator": 1183.4,
+   "last-week": 1508.0
+  },
+  {
+   "day": "2026-06-30",
+   "own": 1437.7,
+   "with-operator": 1511.6,
+   "operator": 1887.8,
+   "last-week": 3481.2
+  },
+  {
+   "day": "2026-07-01",
+   "own": 2342.1,
+   "with-operator": 525.3,
+   "operator": 672.0,
+   "last-week": 5309.8
+  },
+  {
+   "day": "2026-07-02",
+   "own": 1853.7,
+   "with-operator": 407.7,
+   "operator": 641.6,
+   "last-week": 4562.0
+  },
+  {
+   "day": "2026-07-03",
+   "own": 924.7,
+   "with-operator": 486.2,
+   "operator": 609.3,
+   "last-week": 1592.9
+  },
+  {
+   "day": "2026-07-04",
+   "own": 802.4,
+   "with-operator": 1148.7,
+   "operator": 1284.0,
+   "last-week": 1542.1
+  },
+  {
+   "day": "2026-07-05",
+   "own": 1116.2,
+   "with-operator": 1098.6,
+   "operator": 972.0,
+   "last-week": 1040.2
+  },
+  {
+   "day": "2026-07-06",
+   "own": 1438.4,
+   "with-operator": 578.1,
+   "operator": 603.2,
+   "last-week": 1681.2
+  },
+  {
+   "day": "2026-07-07",
+   "own": 884.7,
+   "with-operator": 732.4,
+   "operator": 850.5,
+   "last-week": 3077.0
+  },
+  {
+   "day": "2026-07-08",
+   "own": 680.0,
+   "with-operator": 708.3,
+   "operator": 522.1,
+   "last-week": 4801.9
+  },
+  {
+   "day": "2026-07-09",
+   "own": 496.3,
+   "with-operator": 720.8,
+   "operator": 530.2,
+   "last-week": 3343.6
+  },
+  {
+   "day": "2026-07-10",
+   "own": 902.5,
+   "with-operator": 668.2,
+   "operator": 716.8,
+   "last-week": 1359.9
+  },
+  {
+   "day": "2026-07-11",
+   "own": 1778.1,
+   "with-operator": 1061.7,
+   "operator": 1164.0,
+   "last-week": 1890.6
+  },
+  {
+   "day": "2026-07-12",
+   "own": 763.1,
+   "with-operator": 638.8,
+   "operator": 689.9,
+   "last-week": 1028.7
+  },
+  {
+   "day": "2026-07-13",
+   "own": 580.9,
+   "with-operator": 867.7,
+   "operator": 888.6,
+   "last-week": 1041.3
+  },
+  {
+   "day": "2026-07-14",
+   "own": 859.9,
+   "with-operator": 1070.7,
+   "operator": 1014.6,
+   "last-week": 1927.7
+  },
+  {
+   "day": "2026-07-15",
+   "own": 480.0,
+   "with-operator": 508.6,
+   "operator": 435.7,
+   "last-week": 1580.4
+  },
+  {
+   "day": "2026-07-16",
+   "own": 486.0,
+   "with-operator": 514.6,
+   "operator": 630.6,
+   "last-week": 1613.6
+  },
+  {
+   "day": "2026-07-17",
+   "own": 450.3,
+   "with-operator": 318.0,
+   "operator": 390.9,
+   "last-week": 967.7
+  },
+  {
+   "day": "2026-07-18",
+   "own": 593.9,
+   "with-operator": 898.1,
+   "operator": 813.2,
+   "last-week": 670.1
+  },
+  {
+   "day": "2026-07-19",
+   "own": 1227.3,
+   "with-operator": 872.8,
+   "operator": 982.3,
+   "last-week": 774.9
+  },
+  {
+   "day": "2026-07-20",
+   "own": 513.1,
+   "with-operator": 1063.2,
+   "operator": 1019.8,
+   "last-week": 1177.3
+  },
+  {
+   "day": "2026-07-21",
+   "own": 326.3,
+   "with-operator": 1726.3,
+   "operator": 1847.7,
+   "last-week": 1009.6
+  },
+  {
+   "day": "2026-07-22",
+   "own": 682.3,
+   "with-operator": 306.4,
+   "operator": 420.5,
+   "last-week": 1082.1
+  },
+  {
+   "day": "2026-07-23",
+   "own": 1588.8,
+   "with-operator": 557.3,
+   "operator": 862.0,
+   "last-week": 1095.6
+  },
+  {
+   "day": "2026-07-24",
+   "own": 1293.7,
+   "with-operator": 1040.4,
+   "operator": 1135.0,
+   "last-week": 1256.9
+  },
+  {
+   "day": "2026-07-25",
+   "own": 736.9,
+   "with-operator": 470.0,
+   "operator": 560.1,
+   "last-week": 972.5
+  },
+  {
+   "day": "2026-07-26",
+   "own": 601.9,
+   "with-operator": 734.5,
+   "operator": 714.0,
+   "last-week": 907.9
+  },
+  {
+   "day": "2026-07-27",
+   "own": 471.5,
+   "with-operator": 934.1,
+   "operator": 966.2,
+   "last-week": 691.8
+  },
+  {
+   "day": "2026-07-28",
+   "own": 842.9,
+   "with-operator": 728.5,
+   "operator": 922.3,
+   "last-week": 522.7
+  },
+  {
+   "day": "2026-07-29",
+   "own": 652.5,
+   "with-operator": 876.7,
+   "operator": 853.0,
+   "last-week": 457.3
+  },
+  {
+   "day": "2026-07-30",
+   "own": 677.9,
+   "with-operator": 686.3,
+   "operator": 1091.6,
+   "last-week": 606.4
+  },
+  {
+   "day": "2026-07-31",
+   "own": 990.1,
+   "with-operator": 852.0,
+   "operator": 992.7,
+   "last-week": 919.1
+  },
+  {
+   "day": "2026-08-01",
+   "own": 990.9,
+   "with-operator": 496.0,
+   "operator": 504.7,
+   "last-week": 1154.5
+  },
+  {
+   "day": "2026-08-02",
+   "own": 653.9,
+   "with-operator": 578.0,
+   "operator": 683.8,
+   "last-week": 864.9
+  },
+  {
+   "day": "2026-08-03",
+   "own": 1026.6,
+   "with-operator": 847.9,
+   "operator": 855.8,
+   "last-week": 1433.6
+  },
+  {
+   "day": "2026-08-04",
+   "own": 1098.3,
+   "with-operator": 623.2,
+   "operator": 648.5,
+   "last-week": 3440.0
+  },
+  {
+   "day": "2026-08-05",
+   "own": 679.2,
+   "with-operator": 495.4,
+   "operator": 414.2,
+   "last-week": 1175.8
+  },
+  {
+   "day": "2026-08-06",
+   "own": 768.0,
+   "with-operator": 1003.5,
+   "operator": 1259.9,
+   "last-week": 924.7
+  },
+  {
+   "day": "2026-08-07",
+   "own": 878.9,
+   "with-operator": 349.9,
+   "operator": 402.7,
+   "last-week": 678.1
+  },
+  {
+   "day": "2026-08-08",
+   "own": 1085.8,
+   "with-operator": 326.0,
+   "operator": 333.0,
+   "last-week": 337.4
+  },
+  {
+   "day": "2026-08-09",
+   "own": 776.2,
+   "with-operator": 721.1,
+   "operator": 888.8,
+   "last-week": 647.5
+  },
+  {
+   "day": "2026-08-10",
+   "own": 1274.5,
+   "with-operator": 457.5,
+   "operator": 658.3,
+   "last-week": 2316.7
+  },
+  {
+   "day": "2026-08-11",
+   "own": 602.2,
+   "with-operator": 662.2,
+   "operator": 857.1,
+   "last-week": 2826.9
+  },
+  {
+   "day": "2026-08-12",
+   "own": 682.1,
+   "with-operator": 499.9,
+   "operator": 488.6,
+   "last-week": 2306.6
+  },
+  {
+   "day": "2026-08-13",
+   "own": 574.6,
+   "with-operator": 813.9,
+   "operator": 874.5,
+   "last-week": 3741.7
+  },
+  {
+   "day": "2026-08-14",
+   "own": 583.3,
+   "with-operator": 430.2,
+   "operator": 377.4,
+   "last-week": 2085.4
+  },
+  {
+   "day": "2026-08-15",
+   "own": 803.1,
+   "with-operator": 506.8,
+   "operator": 438.2,
+   "last-week": 1841.3
+  },
+  {
+   "day": "2026-08-16",
+   "own": 774.2,
+   "with-operator": 431.2,
+   "operator": 390.5,
+   "last-week": 2382.6
+  },
+  {
+   "day": "2026-08-17",
+   "own": 680.5,
+   "with-operator": 622.1,
+   "operator": 571.8,
+   "last-week": 2290.7
+  },
+  {
+   "day": "2026-08-18",
+   "own": 874.2,
+   "with-operator": 449.1,
+   "operator": 593.1,
+   "last-week": 1810.6
+  },
+  {
+   "day": "2026-08-19",
+   "own": 1410.4,
+   "with-operator": 579.1,
+   "operator": 637.3,
+   "last-week": 1624.6
+  },
+  {
+   "day": "2026-08-20",
+   "own": 801.9,
+   "with-operator": 658.2,
+   "operator": 585.0,
+   "last-week": 1692.5
+  },
+  {
+   "day": "2026-08-21",
+   "own": 547.7,
+   "with-operator": 345.6,
+   "operator": 478.9,
+   "last-week": 966.2
+  },
+  {
+   "day": "2026-08-22",
+   "own": 964.8,
+   "with-operator": 653.7,
+   "operator": 683.4,
+   "last-week": 1875.0
+  },
+  {
+   "day": "2026-08-23",
+   "own": 1176.0,
+   "with-operator": 796.4,
+   "operator": 876.6,
+   "last-week": 2833.0
+  },
+  {
+   "day": "2026-08-24",
+   "own": 973.5,
+   "with-operator": 730.4,
+   "operator": 744.5,
+   "last-week": 1591.8
+  },
+  {
+   "day": "2026-08-25",
+   "own": 455.7,
+   "with-operator": 517.5,
+   "operator": 416.8,
+   "last-week": 773.8
+  },
+  {
+   "day": "2026-08-26",
+   "own": 1497.8,
+   "with-operator": 1527.4,
+   "operator": 1420.9,
+   "last-week": 2137.6
+  },
+  {
+   "day": "2026-08-27",
+   "own": 476.9,
+   "with-operator": 527.5,
+   "operator": 776.2,
+   "last-week": 900.1
+  },
+  {
+   "day": "2026-08-28",
+   "own": 1106.4,
+   "with-operator": 597.1,
+   "operator": 785.4,
+   "last-week": 2957.5
+  },
+  {
+   "day": "2026-08-29",
+   "own": 844.9,
+   "with-operator": 707.2,
+   "operator": 831.8,
+   "last-week": 1876.5
+  },
+  {
+   "day": "2026-08-30",
+   "own": 938.5,
+   "with-operator": 919.4,
+   "operator": 935.4,
+   "last-week": 1001.6
+  },
+  {
+   "day": "2026-08-31",
+   "own": 1215.8,
+   "with-operator": 1396.5,
+   "operator": 1532.9,
+   "last-week": 1271.4
+  },
+  {
+   "day": "2026-09-01",
+   "own": 1381.9,
+   "with-operator": 854.8,
+   "operator": 1113.7,
+   "last-week": 2282.3
+  },
+  {
+   "day": "2026-09-02",
+   "own": 814.3,
+   "with-operator": 574.9,
+   "operator": 608.7,
+   "last-week": 1634.5
+  },
+  {
+   "day": "2026-09-03",
+   "own": 1343.4,
+   "with-operator": 439.1,
+   "operator": 266.1,
+   "last-week": 838.1
+  },
+  {
+   "day": "2026-09-04",
+   "own": 1808.5,
+   "with-operator": 871.8,
+   "operator": 800.4,
+   "last-week": 3005.5
+  },
+  {
+   "day": "2026-09-05",
+   "own": 1207.3,
+   "with-operator": 608.8,
+   "operator": 477.3,
+   "last-week": 1329.0
+  },
+  {
+   "day": "2026-09-06",
+   "own": 1258.7,
+   "with-operator": 527.1,
+   "operator": 675.2,
+   "last-week": 3132.6
+  },
+  {
+   "day": "2026-09-07",
+   "own": 1235.5,
+   "with-operator": 1290.3,
+   "operator": 1383.1,
+   "last-week": 2481.5
+  },
+  {
+   "day": "2026-09-08",
+   "own": 1151.9,
+   "with-operator": 402.7,
+   "operator": 379.3,
+   "last-week": 2006.7
+  },
+  {
+   "day": "2026-09-09",
+   "own": 929.5,
+   "with-operator": 606.9,
+   "operator": 678.2,
+   "last-week": 623.2
+  },
+  {
+   "day": "2026-09-10",
+   "own": 796.9,
+   "with-operator": 774.0,
+   "operator": 756.8,
+   "last-week": 1437.6
+  },
+  {
+   "day": "2026-09-11",
+   "own": 808.0,
+   "with-operator": 576.7,
+   "operator": 500.3,
+   "last-week": 1465.2
+  },
+  {
+   "day": "2026-09-12",
+   "own": 1164.3,
+   "with-operator": 571.0,
+   "operator": 488.3,
+   "last-week": 3258.8
+  },
+  {
+   "day": "2026-09-13",
+   "own": 596.5,
+   "with-operator": 551.1,
+   "operator": 414.9,
+   "last-week": 1118.7
+  },
+  {
+   "day": "2026-09-14",
+   "own": 1884.5,
+   "with-operator": 1586.3,
+   "operator": 1241.0,
+   "last-week": 1488.8
+  },
+  {
+   "day": "2026-09-15",
+   "own": 1026.7,
+   "with-operator": 984.2,
+   "operator": 1030.6,
+   "last-week": 1451.6
+  },
+  {
+   "day": "2026-09-16",
+   "own": 1345.2,
+   "with-operator": 1224.6,
+   "operator": 1279.3,
+   "last-week": 1337.0
+  },
+  {
+   "day": "2026-09-17",
+   "own": 895.5,
+   "with-operator": 605.2,
+   "operator": 641.2,
+   "last-week": 1360.2
+  },
+  {
+   "day": "2026-09-18",
+   "own": 709.8,
+   "with-operator": 482.3,
+   "operator": 419.0,
+   "last-week": 910.8
+  },
+  {
+   "day": "2026-09-19",
+   "own": 1858.9,
+   "with-operator": 875.8,
+   "operator": 988.6,
+   "last-week": 3082.1
+  },
+  {
+   "day": "2026-09-20",
+   "own": 899.3,
+   "with-operator": 438.9,
+   "operator": 465.0,
+   "last-week": 1480.5
+  },
+  {
+   "day": "2026-09-21",
+   "own": 671.5,
+   "with-operator": 797.1,
+   "operator": 1102.3,
+   "last-week": 1535.0
+  },
+  {
+   "day": "2026-09-22",
+   "own": 949.2,
+   "with-operator": 758.3,
+   "operator": 828.1,
+   "last-week": 1418.5
+  },
+  {
+   "day": "2026-09-23",
+   "own": 911.7,
+   "with-operator": 642.2,
+   "operator": 783.8,
+   "last-week": 1306.0
+  },
+  {
+   "day": "2026-09-24",
+   "own": 446.3,
+   "with-operator": 429.6,
+   "operator": 525.3,
+   "last-week": 2073.3
+  },
+  {
+   "day": "2026-09-25",
+   "own": 1382.3,
+   "with-operator": 499.4,
+   "operator": 586.5,
+   "last-week": 1476.6
+  },
+  {
+   "day": "2026-09-26",
+   "own": 1061.6,
+   "with-operator": 397.4,
+   "operator": 623.0,
+   "last-week": 2784.6
+  },
+  {
+   "day": "2026-09-27",
+   "own": 687.0,
+   "with-operator": 306.7,
+   "operator": 380.4,
+   "last-week": 832.9
+  },
+  {
+   "day": "2026-09-28",
+   "own": 662.9,
+   "with-operator": 691.6,
+   "operator": 870.7,
+   "last-week": 867.1
+  },
+  {
+   "day": "2026-09-29",
+   "own": 1194.4,
+   "with-operator": 724.7,
+   "operator": 708.3,
+   "last-week": 835.2
+  },
+  {
+   "day": "2026-09-30",
+   "own": 823.8,
+   "with-operator": 1500.7,
+   "operator": 1547.9,
+   "last-week": 504.3
+  },
+  {
+   "day": "2026-10-01",
+   "own": 1990.8,
+   "with-operator": 1470.2,
+   "operator": 1223.7,
+   "last-week": 2002.8
+  },
+  {
+   "day": "2026-10-02",
+   "own": 403.1,
+   "with-operator": 554.2,
+   "operator": 377.4,
+   "last-week": 1829.4
+  },
+  {
+   "day": "2026-10-03",
+   "own": 1106.4,
+   "with-operator": 851.7,
+   "operator": 663.8,
+   "last-week": 1741.9
+  },
+  {
+   "day": "2026-10-04",
+   "own": 1666.1,
+   "with-operator": 872.5,
+   "operator": 689.8,
+   "last-week": 965.7
+  },
+  {
+   "day": "2026-10-05",
+   "own": 696.3,
+   "with-operator": 471.1,
+   "operator": 602.2,
+   "last-week": 1487.3
+  },
+  {
+   "day": "2026-10-06",
+   "own": 965.6,
+   "with-operator": 753.7,
+   "operator": 697.6,
+   "last-week": 2268.0
+  },
+  {
+   "day": "2026-10-07",
+   "own": 758.0,
+   "with-operator": 895.0,
+   "operator": 921.1,
+   "last-week": 1856.6
+  },
+  {
+   "day": "2026-10-08",
+   "own": 577.9,
+   "with-operator": 738.1,
+   "operator": 557.1,
+   "last-week": 1899.2
+  },
+  {
+   "day": "2026-10-09",
+   "own": 1309.4,
+   "with-operator": 796.8,
+   "operator": 666.1,
+   "last-week": 1286.8
+  },
+  {
+   "day": "2026-10-10",
+   "own": 543.9,
+   "with-operator": 555.8,
+   "operator": 578.4,
+   "last-week": 2818.0
+  },
+  {
+   "day": "2026-10-11",
+   "own": 1555.3,
+   "with-operator": 692.3,
+   "operator": 683.0,
+   "last-week": 3480.0
+  },
+  {
+   "day": "2026-10-12",
+   "own": 2173.9,
+   "with-operator": 1234.2,
+   "operator": 1027.9,
+   "last-week": 2341.3
+  },
+  {
+   "day": "2026-10-13",
+   "own": 2011.7,
+   "with-operator": 519.5,
+   "operator": 460.0,
+   "last-week": 2072.6
+  },
+  {
+   "day": "2026-10-14",
+   "own": 1733.8,
+   "with-operator": 1044.4,
+   "operator": 727.5,
+   "last-week": 1829.3
+  },
+  {
+   "day": "2026-10-15",
+   "own": 1231.1,
+   "with-operator": 566.5,
+   "operator": 737.4,
+   "last-week": 1842.8
+  },
+  {
+   "day": "2026-10-16",
+   "own": 1123.9,
+   "with-operator": 724.8,
+   "operator": 778.2,
+   "last-week": 2413.1
+  },
+  {
+   "day": "2026-10-17",
+   "own": 806.6,
+   "with-operator": 715.1,
+   "operator": 798.0,
+   "last-week": 1110.8
+  },
+  {
+   "day": "2026-10-18",
+   "own": 674.6,
+   "with-operator": 772.2,
+   "operator": 736.0,
+   "last-week": 1794.9
+  },
+  {
+   "day": "2026-10-19",
+   "own": 2601.0,
+   "with-operator": 414.9,
+   "operator": 395.6,
+   "last-week": 5822.8
+  },
+  {
+   "day": "2026-10-20",
+   "own": 1571.9,
+   "with-operator": 559.2,
+   "operator": 558.1,
+   "last-week": 4412.0
+  },
+  {
+   "day": "2026-10-21",
+   "own": 1134.3,
+   "with-operator": 730.2,
+   "operator": 698.3,
+   "last-week": 1251.6
+  },
+  {
+   "day": "2026-10-22",
+   "own": 1291.1,
+   "with-operator": 608.8,
+   "operator": 578.6,
+   "last-week": 2770.4
+  },
+  {
+   "day": "2026-10-23",
+   "own": 2251.7,
+   "with-operator": 751.1,
+   "operator": 999.0,
+   "last-week": 3571.0
+  },
+  {
+   "day": "2026-10-24",
+   "own": 1113.5,
+   "with-operator": 845.5,
+   "operator": 792.5,
+   "last-week": 1201.1
+  },
+  {
+   "day": "2026-10-25",
+   "own": 1724.9,
+   "with-operator": 990.9,
+   "operator": 1213.5,
+   "last-week": 2063.0
+  },
+  {
+   "day": "2026-10-26",
+   "own": 1704.3,
+   "with-operator": 700.3,
+   "operator": 838.2,
+   "last-week": 3725.8
+  },
+  {
+   "day": "2026-10-27",
+   "own": 1881.1,
+   "with-operator": 612.1,
+   "operator": 600.5,
+   "last-week": 2607.9
+  },
+  {
+   "day": "2026-10-28",
+   "own": 895.3,
+   "with-operator": 641.5,
+   "operator": 816.6,
+   "last-week": 1685.4
+  },
+  {
+   "day": "2026-10-29",
+   "own": 1595.9,
+   "with-operator": 1028.6,
+   "operator": 1028.0,
+   "last-week": 2657.5
+  },
+  {
+   "day": "2026-10-30",
+   "own": 1251.2,
+   "with-operator": 967.3,
+   "operator": 914.6,
+   "last-week": 2944.9
+  },
+  {
+   "day": "2026-10-31",
+   "own": 1078.6,
+   "with-operator": 733.3,
+   "operator": 791.3,
+   "last-week": 3203.8
+  },
+  {
+   "day": "2026-11-01",
+   "own": 1142.1,
+   "with-operator": 467.9,
+   "operator": 479.8,
+   "last-week": 2711.4
+  },
+  {
+   "day": "2026-11-02",
+   "own": 1200.0,
+   "with-operator": 493.2,
+   "operator": 479.4,
+   "last-week": 3685.6
+  },
+  {
+   "day": "2026-11-03",
+   "own": 1255.3,
+   "with-operator": 735.1,
+   "operator": 757.7,
+   "last-week": 2367.9
+  },
+  {
+   "day": "2026-11-04",
+   "own": 1383.9,
+   "with-operator": 974.5,
+   "operator": 1039.5,
+   "last-week": 3152.9
+  },
+  {
+   "day": "2026-11-05",
+   "own": 1213.1,
+   "with-operator": 385.3,
+   "operator": 459.4,
+   "last-week": 3791.6
+  },
+  {
+   "day": "2026-11-06",
+   "own": 762.3,
+   "with-operator": 429.5,
+   "operator": 309.4,
+   "last-week": 3033.7
+  },
+  {
+   "day": "2026-11-07",
+   "own": 352.9,
+   "with-operator": 361.6,
+   "operator": 395.6,
+   "last-week": 1839.9
+  },
+  {
+   "day": "2026-11-08",
+   "own": 596.8,
+   "with-operator": 598.7,
+   "operator": 519.0,
+   "last-week": 2386.0
+  },
+  {
+   "day": "2026-11-09",
+   "own": 944.3,
+   "with-operator": 721.1,
+   "operator": 648.8,
+   "last-week": 2209.6
+  },
+  {
+   "day": "2026-11-10",
+   "own": 468.6,
+   "with-operator": 423.1,
+   "operator": 413.4,
+   "last-week": 1271.7
+  },
+  {
+   "day": "2026-11-11",
+   "own": 1518.4,
+   "with-operator": 1043.8,
+   "operator": 1214.0,
+   "last-week": 2667.9
+  },
+  {
+   "day": "2026-11-12",
+   "own": 782.5,
+   "with-operator": 883.7,
+   "operator": 1078.8,
+   "last-week": 2527.7
+  },
+  {
+   "day": "2026-11-13",
+   "own": 519.3,
+   "with-operator": 513.6,
+   "operator": 588.7,
+   "last-week": 922.2
+  },
+  {
+   "day": "2026-11-14",
+   "own": 1234.0,
+   "with-operator": 1864.3,
+   "operator": 1988.0,
+   "last-week": 1538.4
+  },
+  {
+   "day": "2026-11-15",
+   "own": 1657.3,
+   "with-operator": 959.6,
+   "operator": 992.3,
+   "last-week": 1545.3
+  },
+  {
+   "day": "2026-11-16",
+   "own": 1079.8,
+   "with-operator": 439.5,
+   "operator": 427.0,
+   "last-week": 582.9
+  },
+  {
+   "day": "2026-11-17",
+   "own": 823.0,
+   "with-operator": 815.6,
+   "operator": 786.4,
+   "last-week": 946.7
+  },
+  {
+   "day": "2026-11-18",
+   "own": 1313.2,
+   "with-operator": 837.5,
+   "operator": 721.7,
+   "last-week": 2570.7
+  },
+  {
+   "day": "2026-11-19",
+   "own": 918.3,
+   "with-operator": 465.6,
+   "operator": 450.5,
+   "last-week": 1213.8
+  },
+  {
+   "day": "2026-11-20",
+   "own": 605.3,
+   "with-operator": 682.5,
+   "operator": 666.0,
+   "last-week": 1147.8
+  },
+  {
+   "day": "2026-11-21",
+   "own": 1095.7,
+   "with-operator": 661.9,
+   "operator": 632.6,
+   "last-week": 1598.0
+  },
+  {
+   "day": "2026-11-22",
+   "own": 1246.2,
+   "with-operator": 1139.3,
+   "operator": 1002.4,
+   "last-week": 1674.4
+  },
+  {
+   "day": "2026-11-23",
+   "own": 1370.5,
+   "with-operator": 591.5,
+   "operator": 735.6,
+   "last-week": 2663.2
+  },
+  {
+   "day": "2026-11-24",
+   "own": 558.3,
+   "with-operator": 399.0,
+   "operator": 421.6,
+   "last-week": 2250.7
+  },
+  {
+   "day": "2026-11-25",
+   "own": 920.4,
+   "with-operator": 418.0,
+   "operator": 465.3,
+   "last-week": 1738.3
+  },
+  {
+   "day": "2026-11-26",
+   "own": 1242.0,
+   "with-operator": 464.0,
+   "operator": 467.0,
+   "last-week": 2068.9
+  },
+  {
+   "day": "2026-11-27",
+   "own": 1651.6,
+   "with-operator": 423.6,
+   "operator": 582.9,
+   "last-week": 1789.3
+  },
+  {
+   "day": "2026-11-28",
+   "own": 1751.4,
+   "with-operator": 640.1,
+   "operator": 591.6,
+   "last-week": 2435.1
+  },
+  {
+   "day": "2026-11-29",
+   "own": 879.9,
+   "with-operator": 580.4,
+   "operator": 480.4,
+   "last-week": 3493.5
+  },
+  {
+   "day": "2026-11-30",
+   "own": 900.7,
+   "with-operator": 572.8,
+   "operator": 374.0,
+   "last-week": 3664.1
+  },
+  {
+   "day": "2026-12-01",
+   "own": 1404.3,
+   "with-operator": 635.2,
+   "operator": 631.6,
+   "last-week": 2270.1
+  },
+  {
+   "day": "2026-12-02",
+   "own": 666.9,
+   "with-operator": 896.0,
+   "operator": 495.5,
+   "last-week": 1617.0
+  },
+  {
+   "day": "2026-12-03",
+   "own": 723.7,
+   "with-operator": 439.4,
+   "operator": 655.0,
+   "last-week": 3026.9
+  },
+  {
+   "day": "2026-12-04",
+   "own": 761.5,
+   "with-operator": 379.4,
+   "operator": 661.9,
+   "last-week": 1673.2
+  },
+  {
+   "day": "2026-12-05",
+   "own": 1075.2,
+   "with-operator": 466.0,
+   "operator": 585.7,
+   "last-week": 1980.7
+  },
+  {
+   "day": "2026-12-06",
+   "own": 568.5,
+   "with-operator": 636.8,
+   "operator": 396.6,
+   "last-week": 2489.9
+  },
+  {
+   "day": "2026-12-07",
+   "own": 1160.1,
+   "with-operator": 286.4,
+   "operator": 372.6,
+   "last-week": 1490.5
+  },
+  {
+   "day": "2026-12-08",
+   "own": 691.7,
+   "with-operator": 475.8,
+   "operator": 501.7,
+   "last-week": 1320.3
+  },
+  {
+   "day": "2026-12-09",
+   "own": 824.1,
+   "with-operator": 706.7,
+   "operator": 676.5,
+   "last-week": 2347.3
+  },
+  {
+   "day": "2026-12-10",
+   "own": 609.0,
+   "with-operator": 1059.6,
+   "operator": 564.1,
+   "last-week": 1780.2
+  },
+  {
+   "day": "2026-12-11",
+   "own": 1506.2,
+   "with-operator": 608.9,
+   "operator": 639.1,
+   "last-week": 1825.2
+  },
+  {
+   "day": "2026-12-12",
+   "own": 770.1,
+   "with-operator": 517.2,
+   "operator": 548.2,
+   "last-week": 1243.9
+  },
+  {
+   "day": "2026-12-13",
+   "own": 501.9,
+   "with-operator": 307.4,
+   "operator": 414.0,
+   "last-week": 2814.9
+  },
+  {
+   "day": "2026-12-14",
+   "own": 1155.6,
+   "with-operator": 436.2,
+   "operator": 629.8,
+   "last-week": 1888.7
+  },
+  {
+   "day": "2026-12-15",
+   "own": 1083.3,
+   "with-operator": 393.9,
+   "operator": 453.1,
+   "last-week": 750.0
+  },
+  {
+   "day": "2026-12-16",
+   "own": 753.4,
+   "with-operator": 376.3,
+   "operator": 403.4,
+   "last-week": 1747.1
+  },
+  {
+   "day": "2026-12-17",
+   "own": 1303.5,
+   "with-operator": 899.4,
+   "operator": 1160.3,
+   "last-week": 3885.3
+  },
+  {
+   "day": "2026-12-18",
+   "own": 1980.0,
+   "with-operator": 810.9,
+   "operator": 912.5,
+   "last-week": 2390.1
+  }
+ ]
+}
