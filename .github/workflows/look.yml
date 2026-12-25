@@ -1,0 +1,13 @@
+name: Look
+on: { push: { branches: [investigate] } }
+permissions: { contents: read }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache/restore@v4
+        with: { path: data, key: none, restore-keys: feeds- }
+      - run: pip install -q -e . && python tools/look.py
