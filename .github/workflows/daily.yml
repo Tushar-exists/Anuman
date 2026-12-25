@@ -1,0 +1,47 @@
+name: Daily forecast
+on:
+  schedule:
+    - cron: "17 9 * * *" # after the operator's 08:45 forecast, well before the day it covers
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["anuman/**", "web/**", ".github/workflows/daily.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: daily
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: feeds-${{ github.run_id }}
+          restore-keys: feeds-
+      - run: pip install -e .
+      - run: python -m anuman daily
+      - name: Commit the forecast before the day it describes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forecasts registry
+          git diff --cached --quiet || { git commit -m "Forecast made on $(date -u +%F)"; git pull --rebase; git push; }
+      - run: cp -r web/. forecasts registry site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
