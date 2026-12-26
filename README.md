@@ -4,6 +4,8 @@
 
 **[See today's forecast](https://tushar-exists.github.io/Anuman/)**
 
+<p align="center"><a href="https://tushar-exists.github.io/Anuman/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/story-dark.svg"><img src="assets/story-light.svg" alt="Anuman: the forecast for Britain's electricity demand on 26 December 2026, drawn half hour by half hour. 2.9% average error, against 3.1% for the grid operator." width="100%"></picture></a></p>
+
 | Average miss over 175 days | MW | % |
 |---|---|---|
 | **Anuman** | **706** | **2.9%** |
