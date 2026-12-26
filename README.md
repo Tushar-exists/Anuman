@@ -1,10 +1,30 @@
-# Anuman
+<p align="center">
+  <a href="https://tushar-exists.github.io/Anuman/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/story-dark.svg">
+    <img src="assets/story-light.svg" alt="Anuman: the forecast for Britain's electricity demand on 26 December 2026, drawn half hour by half hour. 2.9% average error, against 3.1% for the grid operator." width="86%">
+  </picture></a>
+</p>
 
-**Anuman** (अनुमान, "inference") forecasts Great Britain's electricity demand for tomorrow, every morning. The next day it is scored against what happened, and against the grid operator's own forecast.
+<p align="center">
+  <a href="https://github.com/Tushar-exists/Anuman/actions/workflows/ci.yml"><img src="https://github.com/Tushar-exists/Anuman/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Python-16181d?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/LightGBM-16181d?style=flat-square" alt="LightGBM">
+  <img src="https://img.shields.io/badge/FastAPI-16181d?style=flat-square" alt="FastAPI">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-16181d?style=flat-square" alt="GitHub Actions">
+</p>
 
-**[See today's forecast](https://tushar-exists.github.io/Anuman/)**
+<p align="center">
+  <b>Anuman</b> (अनुमान, "inference") forecasts Great Britain's electricity demand every morning.<br>
+  The next day it is scored against what happened, and against the grid operator's own forecast.
+</p>
 
-<p align="center"><a href="https://tushar-exists.github.io/Anuman/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/story-dark.svg"><img src="assets/story-light.svg" alt="Anuman: the forecast for Britain's electricity demand on 26 December 2026, drawn half hour by half hour. 2.9% average error, against 3.1% for the grid operator." width="100%"></picture></a></p>
+<p align="center">
+  <a href="https://tushar-exists.github.io/Anuman/"><b>Today's forecast</b></a> &nbsp;·&nbsp;
+  <a href="docs/DESIGN.md"><b>Design notes</b></a> &nbsp;·&nbsp;
+  <a href="forecasts"><b>Every past forecast</b></a>
+</p>
+
+## How good is it?
 
 | Average miss over 175 days | MW | % |
 |---|---|---|
@@ -41,7 +61,10 @@ These figures come from a backtest up to 18 December 2026: each month was foreca
 | Serving | [`api.py`](anuman/api.py), Docker |
 | Schedule and delivery | [`daily.yml`](.github/workflows/daily.yml) |
 
-## Run it
+<details>
+<summary><b>Run it</b></summary>
+
+<br>
 
 ```bash
 pip install -e '.[dev]'
@@ -50,7 +73,12 @@ python -m anuman daily      # downloads about three years of data the first time
 python -m anuman serve      # http://localhost:8000/docs
 ```
 
-## Limits
+</details>
+
+<details>
+<summary><b>Limits, stated plainly</b></summary>
+
+<br>
 
 - It depends on the operator publishing on time. When that fails, it uses its own weaker model, as it did on its very first day.
 - Two kinds of model were compared on the same 175 days that are reported, which flatters the winner slightly. The live record has no such problem.
@@ -58,6 +86,8 @@ python -m anuman serve      # http://localhost:8000/docs
 - GitHub's scheduler can start late. The forecast still comes out many hours before the day it covers, using only readings from before 08:00.
 
 The decisions and the mistakes are in [docs/DESIGN.md](docs/DESIGN.md).
+
+</details>
 
 ---
 
