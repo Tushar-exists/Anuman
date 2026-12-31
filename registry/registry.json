@@ -210,6 +210,41 @@
       "champion_mae": 420.2,
       "passed": false,
       "promoted": false
+    },
+    {
+      "kind": "with-operator",
+      "margin": 308.5,
+      "trained_on": 49329,
+      "from": "2024-02-22",
+      "to": "2026-12-18",
+      "expected_mae": 702.2,
+      "importance": {
+        "season_cos": 0.115,
+        "recent_change": 0.108,
+        "season_sin": 0.107,
+        "temperature_day": 0.091,
+        "operator": 0.09,
+        "sunshine": 0.083,
+        "temperature_change": 0.083,
+        "wind": 0.076,
+        "temperature": 0.054,
+        "weekday": 0.045,
+        "half_hour": 0.043,
+        "week_ago": 0.038,
+        "two_weeks_ago": 0.031,
+        "two_days_ago": 0.026,
+        "from_christmas": 0.008,
+        "holiday": 0.002
+      },
+      "version": "v7",
+      "why": [
+        "inputs moved: temperature, wind"
+      ],
+      "against": "v1",
+      "challenger_mae": 563.5,
+      "champion_mae": 417.4,
+      "passed": false,
+      "promoted": false
     }
   ]
 }

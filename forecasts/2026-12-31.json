@@ -1,0 +1,343 @@
+{
+ "issued": "2026-12-31",
+ "made_at": "2026-12-31T17:10:42+00:00",
+ "model": "fallback",
+ "points": [
+  {
+   "time": "2027-01-01T05:00Z",
+   "operator": null,
+   "forecast": 20089.0,
+   "low": 18481.0,
+   "high": 23018.0
+  },
+  {
+   "time": "2027-01-01T05:30Z",
+   "operator": null,
+   "forecast": 20323.0,
+   "low": 18380.0,
+   "high": 23198.0
+  },
+  {
+   "time": "2027-01-01T06:00Z",
+   "operator": null,
+   "forecast": 21164.0,
+   "low": 18391.0,
+   "high": 24308.0
+  },
+  {
+   "time": "2027-01-01T06:30Z",
+   "operator": null,
+   "forecast": 21919.0,
+   "low": 19092.0,
+   "high": 26398.0
+  },
+  {
+   "time": "2027-01-01T07:00Z",
+   "operator": null,
+   "forecast": 22893.0,
+   "low": 20402.0,
+   "high": 28271.0
+  },
+  {
+   "time": "2027-01-01T07:30Z",
+   "operator": null,
+   "forecast": 23368.0,
+   "low": 20858.0,
+   "high": 29071.0
+  },
+  {
+   "time": "2027-01-01T08:00Z",
+   "operator": null,
+   "forecast": 23543.0,
+   "low": 22109.0,
+   "high": 31215.0
+  },
+  {
+   "time": "2027-01-01T08:30Z",
+   "operator": null,
+   "forecast": 24378.0,
+   "low": 22341.0,
+   "high": 32424.0
+  },
+  {
+   "time": "2027-01-01T09:00Z",
+   "operator": null,
+   "forecast": 25514.0,
+   "low": 23260.0,
+   "high": 33832.0
+  },
+  {
+   "time": "2027-01-01T09:30Z",
+   "operator": null,
+   "forecast": 26300.0,
+   "low": 23997.0,
+   "high": 33993.0
+  },
+  {
+   "time": "2027-01-01T10:00Z",
+   "operator": null,
+   "forecast": 27409.0,
+   "low": 25650.0,
+   "high": 34628.0
+  },
+  {
+   "time": "2027-01-01T10:30Z",
+   "operator": null,
+   "forecast": 27938.0,
+   "low": 26324.0,
+   "high": 34463.0
+  },
+  {
+   "time": "2027-01-01T11:00Z",
+   "operator": null,
+   "forecast": 29016.0,
+   "low": 26964.0,
+   "high": 34280.0
+  },
+  {
+   "time": "2027-01-01T11:30Z",
+   "operator": null,
+   "forecast": 30098.0,
+   "low": 27663.0,
+   "high": 34855.0
+  },
+  {
+   "time": "2027-01-01T12:00Z",
+   "operator": null,
+   "forecast": 29968.0,
+   "low": 29107.0,
+   "high": 35080.0
+  },
+  {
+   "time": "2027-01-01T12:30Z",
+   "operator": null,
+   "forecast": 30794.0,
+   "low": 29940.0,
+   "high": 34588.0
+  },
+  {
+   "time": "2027-01-01T13:00Z",
+   "operator": null,
+   "forecast": 30912.0,
+   "low": 30528.0,
+   "high": 35235.0
+  },
+  {
+   "time": "2027-01-01T13:30Z",
+   "operator": null,
+   "forecast": 30945.0,
+   "low": 30520.0,
+   "high": 35189.0
+  },
+  {
+   "time": "2027-01-01T14:00Z",
+   "operator": null,
+   "forecast": 31089.0,
+   "low": 30334.0,
+   "high": 35167.0
+  },
+  {
+   "time": "2027-01-01T14:30Z",
+   "operator": null,
+   "forecast": 31279.0,
+   "low": 29865.0,
+   "high": 34948.0
+  },
+  {
+   "time": "2027-01-01T15:00Z",
+   "operator": null,
+   "forecast": 31341.0,
+   "low": 29382.0,
+   "high": 34587.0
+  },
+  {
+   "time": "2027-01-01T15:30Z",
+   "operator": null,
+   "forecast": 31474.0,
+   "low": 29141.0,
+   "high": 34715.0
+  },
+  {
+   "time": "2027-01-01T16:00Z",
+   "operator": null,
+   "forecast": 31593.0,
+   "low": 28237.0,
+   "high": 35417.0
+  },
+  {
+   "time": "2027-01-01T16:30Z",
+   "operator": null,
+   "forecast": 31594.0,
+   "low": 27950.0,
+   "high": 35097.0
+  },
+  {
+   "time": "2027-01-01T17:00Z",
+   "operator": null,
+   "forecast": 31592.0,
+   "low": 27417.0,
+   "high": 34706.0
+  },
+  {
+   "time": "2027-01-01T17:30Z",
+   "operator": null,
+   "forecast": 31221.0,
+   "low": 26646.0,
+   "high": 36091.0
+  },
+  {
+   "time": "2027-01-01T18:00Z",
+   "operator": null,
+   "forecast": 30561.0,
+   "low": 25321.0,
+   "high": 35200.0
+  },
+  {
+   "time": "2027-01-01T18:30Z",
+   "operator": null,
+   "forecast": 29313.0,
+   "low": 24787.0,
+   "high": 34154.0
+  },
+  {
+   "time": "2027-01-01T19:00Z",
+   "operator": null,
+   "forecast": 28406.0,
+   "low": 24296.0,
+   "high": 33060.0
+  },
+  {
+   "time": "2027-01-01T19:30Z",
+   "operator": null,
+   "forecast": 27856.0,
+   "low": 24210.0,
+   "high": 32264.0
+  },
+  {
+   "time": "2027-01-01T20:00Z",
+   "operator": null,
+   "forecast": 27257.0,
+   "low": 23788.0,
+   "high": 31502.0
+  },
+  {
+   "time": "2027-01-01T20:30Z",
+   "operator": null,
+   "forecast": 27049.0,
+   "low": 23993.0,
+   "high": 31823.0
+  },
+  {
+   "time": "2027-01-01T21:00Z",
+   "operator": null,
+   "forecast": 26436.0,
+   "low": 23001.0,
+   "high": 30199.0
+  },
+  {
+   "time": "2027-01-01T21:30Z",
+   "operator": null,
+   "forecast": 26277.0,
+   "low": 22525.0,
+   "high": 29147.0
+  },
+  {
+   "time": "2027-01-01T22:00Z",
+   "operator": null,
+   "forecast": 25706.0,
+   "low": 21880.0,
+   "high": 28703.0
+  },
+  {
+   "time": "2027-01-01T22:30Z",
+   "operator": null,
+   "forecast": 24478.0,
+   "low": 21184.0,
+   "high": 27312.0
+  },
+  {
+   "time": "2027-01-01T23:00Z",
+   "operator": null,
+   "forecast": 23459.0,
+   "low": 20717.0,
+   "high": 26140.0
+  },
+  {
+   "time": "2027-01-01T23:30Z",
+   "operator": null,
+   "forecast": 23318.0,
+   "low": 20530.0,
+   "high": 25581.0
+  },
+  {
+   "time": "2027-01-02T00:00Z",
+   "operator": null,
+   "forecast": 23752.0,
+   "low": 21189.0,
+   "high": 25526.0
+  },
+  {
+   "time": "2027-01-02T00:30Z",
+   "operator": null,
+   "forecast": 24264.0,
+   "low": 21709.0,
+   "high": 25838.0
+  },
+  {
+   "time": "2027-01-02T01:00Z",
+   "operator": null,
+   "forecast": 23806.0,
+   "low": 21396.0,
+   "high": 25516.0
+  },
+  {
+   "time": "2027-01-02T01:30Z",
+   "operator": null,
+   "forecast": 23246.0,
+   "low": 20764.0,
+   "high": 24977.0
+  },
+  {
+   "time": "2027-01-02T02:00Z",
+   "operator": null,
+   "forecast": 22782.0,
+   "low": 20359.0,
+   "high": 24632.0
+  },
+  {
+   "time": "2027-01-02T02:30Z",
+   "operator": null,
+   "forecast": 22391.0,
+   "low": 19734.0,
+   "high": 23945.0
+  },
+  {
+   "time": "2027-01-02T03:00Z",
+   "operator": null,
+   "forecast": 21238.0,
+   "low": 18639.0,
+   "high": 23258.0
+  },
+  {
+   "time": "2027-01-02T03:30Z",
+   "operator": null,
+   "forecast": 20596.0,
+   "low": 18130.0,
+   "high": 22684.0
+  },
+  {
+   "time": "2027-01-02T04:00Z",
+   "operator": null,
+   "forecast": 20349.0,
+   "low": 18131.0,
+   "high": 23376.0
+  },
+  {
+   "time": "2027-01-02T04:30Z",
+   "operator": null,
+   "forecast": 19952.0,
+   "low": 17873.0,
+   "high": 23101.0
+  }
+ ]
+}
